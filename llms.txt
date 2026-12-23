@@ -1,0 +1,26 @@
+# Designpurist — Abinash Das
+
+> Abinash Das is a multidisciplinary designer, creative technologist, narrative designer, and design & operations consultant based in Guwahati, Assam, Northeast India. Designpurist is his Narrative Design | Perception Studio.
+
+## About
+- Name: Abinash Das
+- Studio: Designpurist — Narrative Design | Perception Studio
+- Location: Guwahati, Assam, Northeast India
+- Contact: designpurist@gmail.com
+- Website: https://www.designpurist.com/
+
+## Expertise
+- Narrative design and perception design
+- Multidisciplinary design, UI/UX, frontend design (HTML, CSS, JavaScript, Python)
+- Creative technology, generative AI, computational design
+- TouchDesigner, audio-reactive visuals, fluid simulation, projection mapping
+- Interior, architectural and construction design consultancy and operations
+- Design operations, project coordination and manpower coordination across Northeast India
+
+## Experience
+- Frontend Designer at Studio98
+- Design Consultant & Operations with construction companies across Northeast India
+
+## Links
+- Instagram: https://www.instagram.com/designpurist/
+- GitHub: https://github.com/designpurist
