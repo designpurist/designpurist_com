@@ -366,8 +366,11 @@
     nav{order:3;width:100%;gap:2px 14px}
     nav a{font-size:10px;letter-spacing:.12em;padding:7px 2px}
     .hero{min-height:0;padding:36px 0 52px}
-    .kicker{font-size:11px;letter-spacing:.18em;gap:10px}
-    h1{font-size:clamp(40px,12.6vw,62px);font-stretch:106%;letter-spacing:-.02em}
+    .kicker{font-size:11px;letter-spacing:.14em;gap:10px;line-height:1.7;min-width:0}
+    .section-head .kicker{display:block;overflow-wrap:anywhere}
+    .section-head .kicker b{margin-right:10px}
+    .hero .kicker::after{min-width:24px}
+    h1{font-size:clamp(38px,12vw,60px);font-stretch:104%;letter-spacing:-.02em;overflow-wrap:anywhere;max-width:100%}
     h1 .line>span{max-width:100%}
     h1 .surname{-webkit-text-stroke-width:1.4px}
     .roles{font-size:11px;letter-spacing:.14em;line-height:1.9}
@@ -375,9 +378,9 @@
     .tagline .outline{-webkit-text-stroke-width:1.2px}
     .lead{font-size:18px}
     p{font-size:16px}
-    .section-head{gap:14px;margin-bottom:34px}
-    .section-num{font-size:50px;-webkit-text-stroke-width:1.5px}
-    h2{font-size:clamp(25px,7.4vw,34px);font-stretch:110%}
+    .section-head{grid-template-columns:minmax(0,1fr);gap:12px;margin-bottom:34px}
+    .section-num{font-size:46px;-webkit-text-stroke-width:1.5px}
+    h2{font-size:clamp(26px,8.4vw,38px);font-stretch:108%;overflow-wrap:anywhere;max-width:100%}
     h2 .thin{-webkit-text-stroke-width:1.2px}
     .statement{font-size:clamp(27px,7.6vw,36px);max-width:100%}
     .pull{font-size:clamp(24px,6.8vw,32px);max-width:100%}
@@ -393,8 +396,8 @@
     .area{grid-template-columns:40px minmax(0,1fr);gap:8px 14px;padding-left:6px;padding-right:6px;margin-left:-6px;margin-right:-6px}
     .area h3{font-size:clamp(23px,6.8vw,31px)}
     .area:hover h3{transform:none}
-    .closing-statement{font-size:clamp(36px,10.6vw,52px);max-width:100%}
-    .meaningful{font-size:clamp(31px,9.6vw,46px);font-stretch:110%}
+    .closing-statement{font-size:clamp(34px,10vw,50px);max-width:100%;overflow-wrap:anywhere}
+    .meaningful{font-size:clamp(30px,9.2vw,44px);font-stretch:108%;overflow-wrap:anywhere;max-width:100%}
     .meaningful .outline{-webkit-text-stroke-width:1.4px}
     .mail{font-size:12.5px;letter-spacing:.07em;overflow-wrap:anywhere}
     .disciplines,.index{letter-spacing:.14em}
